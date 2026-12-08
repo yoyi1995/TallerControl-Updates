@@ -1,26 +1,20 @@
 {
-    "version": "1.2.1",
-    "build": 18,
-    "publishedAt": "2026-11-13T23:22:14Z",
-    "minimumSupportedVersion": "1.0.0",
-    "mandatory": false,
-    "notes": [
-        "Soporte para distintos tipos de talleres.",
-        "Nuevos tipos flexibles de equipos y vehículos.",
-        "Mejoras de inventario, stock inicial, códigos y barcode.",
-        "Mejoras de sincronización LAN y Cloud.",
-        "Trial de 15 días validado.",
-        "Mejoras de compatibilidad de backups.",
-        "Mejoras de seguridad y estabilidad."
-    ],
-    "windows": {
-        "url": "https://github.com/yoyi1995/TallerControl-Updates/releases/download/v1.2.1/TallerControl-Setup-1.2.1.exe",
-        "sha256": "8BA98B1925F15BF81C70EF663153207B22F6C582F351837A6BB4DD7C201CB2F5",
-        "size": 16453417
-    },
-    "android": {
-        "url": "https://github.com/yoyi1995/TallerControl-Updates/releases/download/v1.2.1/TallerControl-Android-1.2.1.apk",
-        "sha256": "E29FD7F767C5840A4510CBC2199ED1723E7A0A884915B7708F316D7A4945B8E9",
-        "size": 101022908
-    }
+    "version":  "1.2.2",
+    "build":  19,
+    "publishedAt":  "2026-12-08T23:57:33Z",
+    "minimumSupportedVersion":  "1.0.0",
+    "mandatory":  false,
+    "notes":  [
+                  "Trial enrollment and license validation fix."
+              ],
+    "windows":  {
+                    "url":  "https://github.com/yoyi1995/TallerControl-Updates/releases/download/v1.2.2/TallerControl-Setup-1.2.2.exe",
+                    "sha256":  "5F088C97DCD4794B58DA66254E6D7DD73DA04426BFE1E7996C79D3E7DB2C0AE1",
+                    "size":  16453951
+                },
+    "android":  {
+                    "url":  "https://github.com/yoyi1995/TallerControl-Updates/releases/download/v1.2.2/TallerControl-Android-1.2.2.apk",
+                    "sha256":  "FE767233A8FC21F53552196060B391E3D77C1DAC75D7EB9E74A60AAA35BFBF0E",
+                    "size":  101022908
+                }
 }
