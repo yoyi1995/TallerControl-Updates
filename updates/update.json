@@ -1,20 +1,23 @@
 {
-    "version":  "1.2.2",
-    "build":  19,
-    "publishedAt":  "2026-12-08T23:57:33Z",
+    "version":  "1.3.0",
+    "build":  20,
+    "publishedAt":  "2026-12-13T22:59:33Z",
     "minimumSupportedVersion":  "1.0.0",
     "mandatory":  false,
     "notes":  [
-                  "Trial enrollment and license validation fix."
+                  "Inventario financiero con valoración ponderada de seis decimales y tarjetas dinámicas.",
+                  "Correcciones de costo auditadas y mejor conservación de operaciones offline.",
+                  "Permisos Cloud de empleados con revocación y filtrado de datos financieros.",
+                  "SQLite v25; protocolo Cloud v2 permanece desactivado por defecto."
               ],
     "windows":  {
-                    "url":  "https://github.com/yoyi1995/TallerControl-Updates/releases/download/v1.2.2/TallerControl-Setup-1.2.2.exe",
-                    "sha256":  "5F088C97DCD4794B58DA66254E6D7DD73DA04426BFE1E7996C79D3E7DB2C0AE1",
-                    "size":  16453951
+                    "url":  "https://github.com/yoyi1995/TallerControl-Updates/releases/download/v1.3.0/TallerControl-Setup-1.3.0.exe",
+                    "sha256":  "CDF4A97EC99F7D5716F532CF7195922ED50509A573F1038A6C2E4D512A444167",
+                    "size":  16513485
                 },
     "android":  {
-                    "url":  "https://github.com/yoyi1995/TallerControl-Updates/releases/download/v1.2.2/TallerControl-Android-1.2.2.apk",
-                    "sha256":  "FE767233A8FC21F53552196060B391E3D77C1DAC75D7EB9E74A60AAA35BFBF0E",
-                    "size":  101022908
+                    "url":  "https://github.com/yoyi1995/TallerControl-Updates/releases/download/v1.3.0/TallerControl-Android-1.3.0.apk",
+                    "sha256":  "B220448DAE3174CE66DB9F95041DAE2506BFB0CA170399987A788CAD551769B1",
+                    "size":  101629200
                 }
 }
