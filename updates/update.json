@@ -1,23 +1,25 @@
 {
-    "version":  "1.3.0",
-    "build":  20,
-    "publishedAt":  "2026-12-13T22:59:33Z",
-    "minimumSupportedVersion":  "1.0.0",
-    "mandatory":  false,
-    "notes":  [
-                  "Inventario financiero con valoración ponderada de seis decimales y tarjetas dinámicas.",
-                  "Correcciones de costo auditadas y mejor conservación de operaciones offline.",
-                  "Permisos Cloud de empleados con revocación y filtrado de datos financieros.",
-                  "SQLite v25; protocolo Cloud v2 permanece desactivado por defecto."
-              ],
-    "windows":  {
-                    "url":  "https://github.com/yoyi1995/TallerControl-Updates/releases/download/v1.3.0/TallerControl-Setup-1.3.0.exe",
-                    "sha256":  "CDF4A97EC99F7D5716F532CF7195922ED50509A573F1038A6C2E4D512A444167",
-                    "size":  16513485
-                },
-    "android":  {
-                    "url":  "https://github.com/yoyi1995/TallerControl-Updates/releases/download/v1.3.0/TallerControl-Android-1.3.0.apk",
-                    "sha256":  "B220448DAE3174CE66DB9F95041DAE2506BFB0CA170399987A788CAD551769B1",
-                    "size":  101629200
-                }
+  "version": "1.3.1",
+  "build": 21,
+  "publishedAt": "2026-12-15T19:19:25Z",
+  "minimumSupportedVersion": "1.0.0",
+  "mandatory": false,
+  "notes": [
+    "Datos comerciales del taller sincronizados entre dispositivos con mecanismos Cloud existentes.",
+    "Recibos operativos y cotizaciones PDF personalizados por taller.",
+    "Continuidad de la sección activa al guardar operaciones de órdenes.",
+    "Barras horizontales visibles en inventario y órdenes; correcciones ortográficas en textos de la aplicación.",
+    "No se pueden desactivar artículos que aún tienen existencias.",
+    "Migración aditiva SQLite v25 a v26. Cloud v2 continúa desactivado."
+  ],
+  "windows": {
+    "url": "https://github.com/yoyi1995/TallerControl-Updates/releases/download/v1.3.1/TallerControl-Setup-1.3.1.exe",
+    "sha256": "E0DA5F5ECAF0FD4543E90E12627B795BAAF3DA95165DF6649D21FDC2C1B97F5F",
+    "size": 16525743
+  },
+  "android": {
+    "url": "https://github.com/yoyi1995/TallerControl-Updates/releases/download/v1.3.1/TallerControl-Android-1.3.1.apk",
+    "sha256": "98F4766D197628AD9FBCEE27FB28F698F52C945D0D9001AB24BC088359A4E33B",
+    "size": 101809644
+  }
 }
