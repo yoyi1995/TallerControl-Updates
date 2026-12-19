@@ -1,22 +1,28 @@
 {
-  "version": "1.3.2",
-  "build": 22,
-  "publishedAt": "2026-12-16T04:15:30Z",
+  "version": "1.3.3",
+  "build": 23,
+  "publishedAt": "2026-12-18T00:28:27Z",
   "minimumSupportedVersion": "1.0.0",
   "mandatory": false,
   "notes": [
-    "Corrección visual de Datos del negocio y recibos con formulario adaptable a ventanas estrechas y escritorio.",
-    "Compatibilidad con temas claro y oscuro, controles para seleccionar o eliminar el logo y vista previa reactiva.",
-    "No cambia el esquema SQLite ni requiere migraciones."
+    "Notificaciones personalizadas por WhatsApp desde las órdenes; el usuario confirma el envío en WhatsApp.",
+    "Plantillas de mensajes editables con datos del cliente, reparación, total y saldo pendiente.",
+    "Comprobante de valor pendiente para pago en Caja.",
+    "Impresión directa después de registrar una recepción.",
+    "Comprobantes compactos con encabezado centrado, firmas del técnico y cliente, y condiciones personalizables del negocio.",
+    "Formatos de impresión A4, A5, A6 y térmicos de 58 y 80 mm.",
+    "Campo Estado físico opcional.",
+    "Eliminación del paso de fotografías en Nueva recepción.",
+    "Corrección de errores de interfaz en los diálogos de WhatsApp, pagos y entregas."
   ],
   "windows": {
-    "url": "https://github.com/yoyi1995/TallerControl-Updates/releases/download/v1.3.2/TallerControl-Setup-1.3.2.exe",
-    "sha256": "C64007C66992C1A0469F54B3CFF6AD1A9B4D5DC7C7440C19FD5C951229455450",
-    "size": 16528964
+    "url": "https://github.com/yoyi1995/TallerControl-Updates/releases/download/v1.3.3/TallerControl-Setup-1.3.3.exe",
+    "sha256": "40B60B1D1425DCE7BFD742711145D3F88A8AEE2AED02E6828B8C7AD75D883203",
+    "size": 16514385
   },
   "android": {
-    "url": "https://github.com/yoyi1995/TallerControl-Updates/releases/download/v1.3.2/TallerControl-Android-1.3.2.apk",
-    "sha256": "5E51EE093B5E5C8F244C750F643A115BB8F028EE66B41050039BD23749D61114",
-    "size": 101809644
+    "url": "https://github.com/yoyi1995/TallerControl-Updates/releases/download/v1.3.3/TallerControl-Android-1.3.3.apk",
+    "sha256": "40DFA7E0FD1486A7CDD91B6D6AE107BE83FCED0BA7EF4266B9D72DB2AD095F81",
+    "size": 101612944
   }
 }
