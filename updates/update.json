@@ -1,28 +1,25 @@
 {
-  "version": "1.3.3",
-  "build": 23,
-  "publishedAt": "2026-12-18T00:28:27Z",
-  "minimumSupportedVersion": "1.0.0",
-  "mandatory": false,
-  "notes": [
-    "Notificaciones personalizadas por WhatsApp desde las órdenes; el usuario confirma el envío en WhatsApp.",
-    "Plantillas de mensajes editables con datos del cliente, reparación, total y saldo pendiente.",
-    "Comprobante de valor pendiente para pago en Caja.",
-    "Impresión directa después de registrar una recepción.",
-    "Comprobantes compactos con encabezado centrado, firmas del técnico y cliente, y condiciones personalizables del negocio.",
-    "Formatos de impresión A4, A5, A6 y térmicos de 58 y 80 mm.",
-    "Campo Estado físico opcional.",
-    "Eliminación del paso de fotografías en Nueva recepción.",
-    "Corrección de errores de interfaz en los diálogos de WhatsApp, pagos y entregas."
-  ],
-  "windows": {
-    "url": "https://github.com/yoyi1995/TallerControl-Updates/releases/download/v1.3.3/TallerControl-Setup-1.3.3.exe",
-    "sha256": "40B60B1D1425DCE7BFD742711145D3F88A8AEE2AED02E6828B8C7AD75D883203",
-    "size": 16514385
-  },
-  "android": {
-    "url": "https://github.com/yoyi1995/TallerControl-Updates/releases/download/v1.3.3/TallerControl-Android-1.3.3.apk",
-    "sha256": "40DFA7E0FD1486A7CDD91B6D6AE107BE83FCED0BA7EF4266B9D72DB2AD095F81",
-    "size": 101612944
-  }
+    "version":  "1.4.0",
+    "build":  24,
+    "publishedAt":  "2026-12-20T14:26:49Z",
+    "minimumSupportedVersion":  "1.0.0",
+    "mandatory":  false,
+    "notes":  [
+                  "TallerControl AI: consultas en lenguaje natural, seguimiento de conversaciÃ³n y ayuda paso a paso.",
+                  "Resumen del taller con indicadores, recomendaciones, grÃ¡ficos y comparaciones de cobros y gastos.",
+                  "AnÃ¡lisis local de inventario, rotaciÃ³n y sugerencias de reposiciÃ³n.",
+                  "Seguimiento de reparaciones y equipos pendientes de retiro.",
+                  "Procesamiento local que respeta los permisos existentes y no requiere servicios externos de IA.",
+                  "Se conserva el trabajo offline; no se incorpora una migraciÃ³n de base de datos."
+              ],
+    "windows":  {
+                    "url":  "https://github.com/yoyi1995/TallerControl-Updates/releases/download/v1.4.0/TallerControl-Setup-1.4.0.exe",
+                    "sha256":  "6DE019F0B150ED441DC377AD6DCBD8204318D780D959B65D72F2E66C9181EA1A",
+                    "size":  16596654
+                },
+    "android":  {
+                    "url":  "https://github.com/yoyi1995/TallerControl-Updates/releases/download/v1.4.0/TallerControl-Android-1.4.0.apk",
+                    "sha256":  "2EDEB26AC9EDAF165929109BEB8CF1780C3A8D5D10AEA3B899F01C83A26A06E2",
+                    "size":  102415956
+                }
 }
