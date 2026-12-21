@@ -1,25 +1,26 @@
 {
-    "version":  "1.4.0",
-    "build":  24,
-    "publishedAt":  "2026-12-20T14:26:49Z",
+    "version":  "1.4.1",
+    "build":  25,
+    "publishedAt":  "2026-12-21T03:15:48Z",
     "minimumSupportedVersion":  "1.0.0",
     "mandatory":  false,
     "notes":  [
-                  "TallerControl AI: consultas en lenguaje natural, seguimiento de conversaciÃ³n y ayuda paso a paso.",
-                  "Resumen del taller con indicadores, recomendaciones, grÃ¡ficos y comparaciones de cobros y gastos.",
-                  "AnÃ¡lisis local de inventario, rotaciÃ³n y sugerencias de reposiciÃ³n.",
-                  "Seguimiento de reparaciones y equipos pendientes de retiro.",
-                  "Procesamiento local que respeta los permisos existentes y no requiere servicios externos de IA.",
-                  "Se conserva el trabajo offline; no se incorpora una migraciÃ³n de base de datos."
+                  "TallerControl AI comprende mejor preguntas naturales, expresiones informales y consultas de seguimiento.",
+                  "Nueva experiencia conversacional con bienvenida personalizada, sugerencias y contexto entre preguntas.",
+                  "GrÃ¡ficos interactivos de barras, lÃ­neas, pastel y dona, con valores exactos y tooltips para mouse y pantalla tÃ¡ctil.",
+                  "Comparaciones financieras por periodos y meses seleccionados.",
+                  "Indicadores empresariales, tablas agrupadas y recomendaciones basadas en los datos disponibles.",
+                  "Correcciones de presentaciÃ³n, textos y coherencia de los anÃ¡lisis.",
+                  "Procesamiento local y funcionamiento offline, respetando los permisos de cada usuario."
               ],
     "windows":  {
-                    "url":  "https://github.com/yoyi1995/TallerControl-Updates/releases/download/v1.4.0/TallerControl-Setup-1.4.0.exe",
-                    "sha256":  "6DE019F0B150ED441DC377AD6DCBD8204318D780D959B65D72F2E66C9181EA1A",
-                    "size":  16596654
+                    "url":  "https://github.com/yoyi1995/TallerControl-Updates/releases/download/v1.4.1/TallerControl-Setup-1.4.1.exe",
+                    "sha256":  "B3368A60969A4D2AD7AD44756FD2DB250061E73313AA6E2A8BDC5C38A8E11AF5",
+                    "size":  16663257
                 },
     "android":  {
-                    "url":  "https://github.com/yoyi1995/TallerControl-Updates/releases/download/v1.4.0/TallerControl-Android-1.4.0.apk",
-                    "sha256":  "2EDEB26AC9EDAF165929109BEB8CF1780C3A8D5D10AEA3B899F01C83A26A06E2",
-                    "size":  102415956
+                    "url":  "https://github.com/yoyi1995/TallerControl-Updates/releases/download/v1.4.1/TallerControl-Android-1.4.1.apk",
+                    "sha256":  "5BC31AFE17A1A63A53CE829DF81733C80B83750CB2B651553D609DC97426DD64",
+                    "size":  102957056
                 }
 }
