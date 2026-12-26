@@ -1,26 +1,24 @@
 {
-    "version":  "1.4.1",
-    "build":  25,
-    "publishedAt":  "2026-12-21T03:15:48Z",
+    "version":  "2.0.0",
+    "build":  26,
+    "publishedAt":  "2026-12-26T19:20:10Z",
     "minimumSupportedVersion":  "1.0.0",
     "mandatory":  false,
     "notes":  [
-                  "TallerControl AI comprende mejor preguntas naturales, expresiones informales y consultas de seguimiento.",
-                  "Nueva experiencia conversacional con bienvenida personalizada, sugerencias y contexto entre preguntas.",
-                  "GrÃ¡ficos interactivos de barras, lÃ­neas, pastel y dona, con valores exactos y tooltips para mouse y pantalla tÃ¡ctil.",
-                  "Comparaciones financieras por periodos y meses seleccionados.",
-                  "Indicadores empresariales, tablas agrupadas y recomendaciones basadas en los datos disponibles.",
-                  "Correcciones de presentaciÃ³n, textos y coherencia de los anÃ¡lisis.",
-                  "Procesamiento local y funcionamiento offline, respetando los permisos de cada usuario."
+                  "NovaControl 360 con perfil de negocio multirubro configurable.",
+                  "NovaControl AI con consultas, indicadores, graficos y recomendaciones basados en los datos disponibles.",
+                  "Ventas con snapshots historicos del comprador e identidad canonica por taller.",
+                  "Cloud con autoridad de inventario, ventas estructuradas, cobros, Caja y reconciliacion offline.",
+                  "Actualizacion compatible sobre TallerControl 1.4.1 con identificadores tecnicos y firma Android conservados."
               ],
     "windows":  {
-                    "url":  "https://github.com/yoyi1995/TallerControl-Updates/releases/download/v1.4.1/TallerControl-Setup-1.4.1.exe",
-                    "sha256":  "B3368A60969A4D2AD7AD44756FD2DB250061E73313AA6E2A8BDC5C38A8E11AF5",
-                    "size":  16663257
+                    "url":  "https://github.com/yoyi1995/TallerControl-Updates/releases/download/v2.0.0/NovaControl360-Setup-2.0.0.exe",
+                    "sha256":  "A5FCABFE8CE288C655605079ADE1FAB074A3616FC238D3E82BC29877EEF5B4A1",
+                    "size":  16779830
                 },
     "android":  {
-                    "url":  "https://github.com/yoyi1995/TallerControl-Updates/releases/download/v1.4.1/TallerControl-Android-1.4.1.apk",
-                    "sha256":  "5BC31AFE17A1A63A53CE829DF81733C80B83750CB2B651553D609DC97426DD64",
-                    "size":  102957056
+                    "url":  "https://github.com/yoyi1995/TallerControl-Updates/releases/download/v2.0.0/NovaControl360-Android-2.0.0.apk",
+                    "sha256":  "7700CBB1BBC8C539662467CB9E1DB614319B97DBA13C797F3B99BF04ABE26D35",
+                    "size":  104886264
                 }
 }
