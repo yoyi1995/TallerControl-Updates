@@ -1,20 +1,25 @@
 {
-    "version":  "2.0.1",
-    "build":  27,
-    "publishedAt":  "2026-12-27T00:46:49Z",
     "minimumSupportedVersion":  "1.0.0",
-    "mandatory":  false,
-    "notes":  [
-                  "NovaControl 360 2.0.1+27: identidad visual y dominio comercial oficiales actualizados."
-              ],
     "windows":  {
-                    "url":  "https://github.com/yoyi1995/TallerControl-Updates/releases/download/v2.0.1/NovaControl360-Setup-2.0.1.exe",
-                    "sha256":  "FE37CC60F498A5A537E3E573FC39D2967D88E326EBA63E5D2264152F9DF80A46",
-                    "size":  16743009
+                    "url":  "https://github.com/yoyi1995/TallerControl-Updates/releases/download/v2.0.2/NovaControl360-Setup-2.0.2.exe",
+                    "sha256":  "B3312D4E2881711896D333097E04E37743A5349655BE85627B0B3D37035712E5",
+                    "size":  16806494
                 },
+    "mandatory":  false,
+    "publishedAt":  "2026-12-28T03:44:15Z",
     "android":  {
-                    "url":  "https://github.com/yoyi1995/TallerControl-Updates/releases/download/v2.0.1/NovaControl360-Android-2.0.1.apk",
-                    "sha256":  "44941B19955CAB0802D50EE22BB69C7D2319D2D77DCB463C959F86798B598790",
-                    "size":  104886264
-                }
+                    "url":  "https://github.com/yoyi1995/TallerControl-Updates/releases/download/v2.0.2/NovaControl360-Android-2.0.2.apk",
+                    "sha256":  "07C9BE7452BD74603BEC21850A6D559B33B7B5DD34C0CF1E66AA3DEAFEF08DBC",
+                    "size":  105329188
+                },
+    "build":  28,
+    "version":  "2.0.2",
+    "notes":  [
+                  "Aprendizaje semantico local y generalizacion de expresiones confirmadas.",
+                  "Correcciones del usuario y preferencias de presentacion guardadas localmente.",
+                  "Analisis financiero y comercial con indicadores y periodos contextualizados.",
+                  "Recomendaciones explicables adaptadas a los datos y tipo de negocio.",
+                  "Graficos interactivos responsivos y tarjetas KPI mejor organizadas.",
+                  "NovaControl AI procesa localmente y no utiliza APIs externas de IA."
+              ]
 }
